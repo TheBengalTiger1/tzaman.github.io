@@ -7,17 +7,19 @@
 
 # Main Page Setup
 
-title: John Doe's Portfolio # This is what shows up in the tab of the browser
+title: Tahsin Zaman's Portfolio # This is what shows up in the tab of the browser
 
 
 
 # Hero Section
-name: John Doe
-headline: headline message
+name: Tahsin Zaman
+headline: 
 description: >- # dont remove this line. this will ignore all new lines until the next section
-  Write an awesome intro and discuss your highlights and qualification. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+  Mechanical Engineering student at UC San Diego with a strong foundation in CAD design, structural analysis, and hands-on prototyping. 
+  Currently designing payload systems for unmanned aerial vehicles, I excel at translating complex requirements into manufacturable designs. 
+  My experience spans from detailed engineering drawings and simulations to fabrication and testing, with proficiency in MATLAB, Python, and industry-standard design software.
+
+
 
 # Place your profile image in /assets/images/profile-image/folder and edit the file name
 profile_image: ./assets/images/profile-image/avatar.jpeg
